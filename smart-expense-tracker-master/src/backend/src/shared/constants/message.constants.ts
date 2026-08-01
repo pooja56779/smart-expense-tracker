@@ -1,0 +1,15 @@
+export const MESSAGES = {
+  SUCCESS: 'Success',
+  NOT_FOUND: 'Resource not found',
+  INTERNAL_ERROR: 'Internal server error',
+  GENERIC_ERROR: 'Something went wrong',
+  EXPENSES_FETCHED: 'Expenses fetched successfully',
+  EXPENSE_CATEGORIES_FETCHED: 'Expense categories fetched successfully',
+  EXPENSE_SUMMARY_FETCHED: 'Expense summary fetched successfully',
+  EXPENSE_FETCHED: 'Expense fetched successfully',
+  EXPENSE_CREATED: 'Expense created successfully',
+  EXPENSE_UPDATED: 'Expense updated successfully',
+  EXPENSE_DELETED: 'Expense deleted successfully',
+  EXPENSES_DELETED: 'Expenses deleted successfully',
+  DASHBOARD_SUMMARY_FETCHED: 'Dashboard summary fetched successfully',
+} as const;

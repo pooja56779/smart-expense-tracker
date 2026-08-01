@@ -1,0 +1,5 @@
+@mixin card-style {
+  background: var(--surface);
+  border-radius: 1rem;
+  box-shadow: var(--shadow);
+}

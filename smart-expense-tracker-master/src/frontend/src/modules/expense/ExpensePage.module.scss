@@ -1,0 +1,128 @@
+.expensePage {
+  display: grid;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 1.5rem;
+  background: var(--header-gradient);
+  border: 1px solid var(--border);
+  border-radius: 1.5rem;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(16px);
+}
+
+.headerLeft {
+  min-width: 0;
+}
+
+.headerLeft h2 {
+  margin: 0 0 0.5rem;
+}
+
+.summaryCards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.summaryCards .card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 160px;
+  padding: 1.5rem;
+  background: var(--card-gradient);
+}
+
+.headerContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.headerLeft h2 {
+  margin: 0 0 0.5rem;
+}
+
+.header .primary-button {
+  width: auto;
+  min-width: 140px;
+  padding: 0.75rem 1.25rem;
+}
+
+.grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.table {
+  width: 100%;
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: color-mix(in srgb, var(--bg) 56%, rgba(24, 10, 40, 0.72));
+  padding: 1.5rem;
+}
+
+.modalContent {
+  width: min(100%, 560px);
+  max-height: calc(100vh - 4rem);
+  overflow-y: auto;
+  background: var(--surface);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+  backdrop-filter: blur(18px);
+}
+
+.modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.modalClose {
+  border: none;
+  background: var(--surface-muted);
+  color: var(--text);
+  border-radius: 0.85rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+.table {
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .summaryCards,
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    padding: 1.25rem;
+  }
+}
